@@ -58,5 +58,4 @@ This is a **proof-of-concept for learning purposes**, not a diagnostic tool. Rea
 - Deploy behind a simple Streamlit/Gradio demo app
 
 ## Author
-
-Nirmal — B.Tech CSE (Data Science), D Y Patil International University
+Aheli Datta
